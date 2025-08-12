@@ -210,7 +210,7 @@ export default function Index() {
 
             {/* LinkedIn Icon */}
             <button
-              onClick={() => window.open('https://linkedin.com/in/TanmayShrivastav', '_blank')}
+              onClick={() => window.open('https://www.linkedin.com/in/tanmay-shrivastav-158144216', '_blank')}
               className="group p-4 rounded-full bg-gradient-to-r from-blue-500/20 to-cyan-500/20 backdrop-blur-sm border border-cyan-400/30 hover:border-cyan-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
               title="LinkedIn Profile"
             >
@@ -390,7 +390,7 @@ export default function Index() {
             <Button 
               variant="outline" 
               size="lg"
-              onClick={() => window.open('https://linkedin.com/in/TanmayShrivastav', '_blank')}
+              onClick={() => window.open('https://www.linkedin.com/in/tanmay-shrivastav-158144216', '_blank')}
               className="group"
             >
               <Linkedin className="mr-2 h-4 w-4 group-hover:scale-110 transition-transform" />
